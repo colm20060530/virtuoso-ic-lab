@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+*.scs
+*.cdl
+*.gds*
+*.oa
+*.csv
+*.lib
+*.drc
+*.lvs
+*.env
+*.local
+private/
+psf/
+runs/
+project_*/

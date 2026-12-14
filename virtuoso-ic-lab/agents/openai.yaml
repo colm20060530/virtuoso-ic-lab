@@ -1,0 +1,4 @@
+interface:
+  display_name: "Virtuoso 模拟集成电路实验"
+  short_description: "七套工艺识别、原理图与前仿、版图验证及寄生后仿"
+  default_prompt: "使用 $virtuoso-ic-lab 先核对工程和工艺，再完成指定设计与验证，列出实际结果和未验证项。"
